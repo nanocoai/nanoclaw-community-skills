@@ -3,7 +3,7 @@ name: add-soldy-brief
 description: Check a NanoClaw operator's Soldy connection or compare Marketing Studio templates for a product shoot. Use in Claude Code on the host when the operator wants a brief to share with one group, without generating media.
 ---
 
-> Contributed by [@simonzhou-soldy](https://github.com/simonzhou-soldy)
+> Contributed by [@simonzhou-soldy](https://github.com/simonzhou-soldy) — [PR #3](https://github.com/nanocoai/nanoclaw-community-skills/pull/3)
 
 # Plan a product shoot for a NanoClaw group
 
